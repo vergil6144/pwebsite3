@@ -1,12 +1,25 @@
-@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap');
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-body {
-  font-family: "Cascadia Code", monospace;
+@import "tailwindcss";
+
+:root {
+  --bg: #282a36;
+  --fg: #f8f8f2;
+  --muted: #6272a4;
+  --pink: #ff79c6;
+  --line: rgba(98, 114, 164, 0.35);
 }
-.links{
-    font-weight: bold;
-    font-size: 1.3rem;
-    /* transition: color 0.1s ease-in-out; */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  font-family: var(--font-mono), "Cascadia Code", ui-monospace, monospace;
+}
+
+a {
+  color: inherit;
 }
